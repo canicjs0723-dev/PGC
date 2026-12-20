@@ -22,7 +22,7 @@ export default function HomeHighlightsSlider() {
   }, [slideCount]);
 
   return (
-    <section className="mt-14 grid min-h-[560px] overflow-hidden bg-charcoal text-white lg:min-h-[640px] lg:grid-cols-2" aria-label={L("Pangyo Global Campus highlights", "板桥环球园区亮点")}>
+    <section className="pgc-legacy-zh-font mt-14 grid min-h-[560px] overflow-hidden bg-charcoal text-white lg:min-h-[640px] lg:grid-cols-2" aria-label={L("Pangyo Global Campus highlights", "板桥环球园区亮点")}>
       <div className="relative min-h-[320px] bg-charcoal lg:min-h-[640px]">
         {homeHighlights.map((slide, index) => (
           <Image

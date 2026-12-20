@@ -9,6 +9,10 @@
    self-hosted as WOFF2 chunks (no external font CDN). It is applied only under html:lang(zh) below, so English
    pages never download it and keep Pretendard / Tinos. */
 @import "./fonts/noto-sans-sc.css";
+/* The home page highlights slider keeps the original Chinese fonts (Noto Sans SC / Noto Serif SC for Chinese
+   characters, Pretendard / Tinos for letters and digits; see .pgc-legacy-zh-font below). Also self-hosted,
+   SIL OFL 1.1 (public/fonts/NotoSerifSC-OFL.txt). */
+@import "./fonts/noto-sc-cjk.css";
 @import "tailwindcss";
 
 /* Digits only (0-9): the exact Pretendard Variable face used by the room tabs, subset so it can
@@ -70,6 +74,13 @@ body {
 html:lang(zh) {
   --pgc-sans: "PGC Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
   --pgc-serif: "PGC Noto Sans SC", "PingFang SC", "Microsoft YaHei", sans-serif;
+}
+
+/* Exception: the home page highlights slider keeps the fonts the Chinese pages used before. */
+html:lang(zh) .pgc-legacy-zh-font {
+  --pgc-sans: "PGC Numerals", "PGC Sans SC", "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "PingFang SC", "Microsoft YaHei", sans-serif;
+  --pgc-serif: "PGC Numerals", "PGC Serif SC", "Tinos", "Times New Roman", "Songti SC", "SimSun", serif;
+  font-family: var(--pgc-sans);
 }
 
 /* Chinese has no spaces between words, so lines must be allowed to break between characters (keep-all would

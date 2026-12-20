@@ -74,6 +74,13 @@ export function pageMeta(locale: Locale) {
         "板桥环球园区（TH212，205栋）周边的餐饮、景点及生活便利设施。",
       ),
     },
+    facilities: {
+      title: L("Information · Facilities", "周边信息 · 设施"),
+      description: L(
+        "How to use the appliances, wall switches and entrance panel, the Unit 403 kitchen cabinets and waste sorting at Pangyo Global Campus.",
+        "板桥环球园区的家电与开关使用方法、403室厨房收纳及垃圾分类指南。",
+      ),
+    },
     contact: {
       title: L("Contact", "联系我们"),
       description: L(

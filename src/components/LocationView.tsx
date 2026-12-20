@@ -91,6 +91,7 @@ export default function LocationView() {
         items={[
           { label: L("Location", "位置"), href: "/information/location", active: true },
           { label: L("Neighborhood", "周边"), href: "/information/neighborhood", active: false },
+          { label: L("Facilities", "设施"), href: "/information/facilities", active: false },
         ]}
       />
 

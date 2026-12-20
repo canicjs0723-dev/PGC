@@ -1,4 +1,5 @@
-// Builds src/app/fonts/noto-sc-cjk.css: the Noto Sans/Serif SC variable fonts restricted to Chinese
+// Builds src/app/fonts/noto-sc-cjk.css (used only by the home page highlights slider on Chinese pages,
+// .pgc-legacy-zh-font in globals.css): the Noto Sans/Serif SC variable fonts restricted to Chinese
 // characters and CJK punctuation, under their own family names. They sit in front of the Latin fonts in
 // each stack, so Chinese uses Noto SC while letters and digits keep Pretendard / Tinos (Pretendard also
 // carries some Hanja, which would otherwise mix Korean-style glyphs into Chinese text).

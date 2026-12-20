@@ -135,6 +135,7 @@ export default function NeighborhoodView() {
         items={[
           { label: L("Location", "位置"), href: "/information/location", active: false },
           { label: L("Neighborhood", "周边"), href: "/information/neighborhood", active: true },
+          { label: L("Facilities", "设施"), href: "/information/facilities", active: false },
         ]}
       />
 

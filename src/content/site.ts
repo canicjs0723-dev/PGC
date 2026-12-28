@@ -27,7 +27,7 @@ export function siteContent(L: L) {
     name: L("Pangyo Global Campus", "板桥环球园区"),
     short: "PGC",
     tagline: L("A refined stay for work and rest.", "兼顾工作与休憩的雅致居所。"),
-    operator: "RONDA KOREA",
+    operator: "RONDA CORPORATION",
     complex: L("TH212 Pangyo", "板桥TH212"),
     address: {
       rooms: L("Building 205, Units 403 & 404", "205栋 403、404室"),

@@ -66,7 +66,7 @@ export default function Footer() {
           </div>
 
           <div className="mt-14 flex flex-col gap-3 border-t border-white/15 pt-6 text-[12px] uppercase tracking-[0.16em] text-white/50 md:flex-row md:justify-between">
-            <p>© {new Date().getFullYear()} {site.operator === "RONDA KOREA" ? "RONDA Korea" : site.operator}. {L("All rights reserved.", "保留所有权利。")}</p>
+            <p>© {new Date().getFullYear()} {site.operator}. {L("All rights reserved.", "保留所有权利。")}</p>
             <SiteLink href="/privacy" className="hover:text-white">
               {L("Privacy Notice", "隐私声明")}
             </SiteLink>

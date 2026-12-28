@@ -13,7 +13,7 @@
  *   3. Copy the Web app URL (https://script.google.com/macros/s/…/exec) into
  *      src/content/site.ts → contactFormUrl.
  */
-const TO = "evan.kim@rondakorea.com";
+const TO = "evan.kim@rondacorp.com";
 
 // Opening the web-app URL in a browser shows this line, which confirms the deployment runs this code.
 function doGet() {

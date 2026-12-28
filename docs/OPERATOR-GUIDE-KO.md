@@ -132,7 +132,7 @@ npm run build -- --webpack
 4. 업로드 후 홈과 모든 하위 페이지, 이미지, 모바일 레이아웃, 문의 양식을 확인합니다.
 5. 새 배포는 `out/` 전체를 최신 결과로 교체합니다. 기존 웹 루트에서 사이트와 무관한 파일을 삭제하지 않도록 업로드 대상 경로를 확인하세요.
 
-호스팅이 Node.js 서버 실행을 지원하는 경우에는 정적 업로드와 별도로 서버 배포 구성을 마련해야 합니다. 위 절차는 FTP/SFTP만 제공하는 정적 호스팅 기준입니다. 문의 양식은 FormSubmit을 통해 evan.kim@rondakorea.com으로 전송되므로, 최초 1회 수신함에서 활성화(Activate Form)가 되어 있어야 합니다.
+호스팅이 Node.js 서버 실행을 지원하는 경우에는 정적 업로드와 별도로 서버 배포 구성을 마련해야 합니다. 위 절차는 FTP/SFTP만 제공하는 정적 호스팅 기준입니다. 문의 양식은 FormSubmit을 통해 evan.kim@rondacorp.com으로 전송되므로, 최초 1회 수신함에서 활성화(Activate Form)가 되어 있어야 합니다.
 
 ## 9. 관리자 로그인 CMS 검토
 
@@ -142,7 +142,7 @@ npm run build -- --webpack
 
 ## 문의 메일 자동 전송 (Google Apps Script)
 
-홈페이지(GitHub Pages)는 직접 메일을 보낼 수 없어서, 운영자의 Google 계정에 작은 "메일 발송 스크립트"를 하나 만들어 문의를 evan.kim@rondakorea.com 으로 보냅니다. 스크립트는 그 주소로만 보내도록 되어 있습니다. 설정 전에는 문의 버튼이 방문자의 메일 앱을 엽니다.
+홈페이지(GitHub Pages)는 직접 메일을 보낼 수 없어서, 운영자의 Google 계정에 작은 "메일 발송 스크립트"를 하나 만들어 문의를 evan.kim@rondacorp.com 으로 보냅니다. 스크립트는 그 주소로만 보내도록 되어 있습니다. 설정 전에는 문의 버튼이 방문자의 메일 앱을 엽니다.
 
 1. https://script.google.com 에 Google 계정으로 로그인 → **새 프로젝트**
 2. 기본 코드를 모두 지우고 `docs/contact-form-apps-script.gs` 내용을 붙여넣기 → 저장(💾)

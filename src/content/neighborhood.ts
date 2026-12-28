@@ -2,7 +2,8 @@ import type { L } from "@/i18n/core";
 
 // Neighborhood tab (Information → Neighborhood). DRAFT CONTENT: names, distances, times and hours below were
 // read from the design mock-up and must be checked against Naver Map before publishing. Edit here only.
-// `query` is the Naver Map search used by the Map button (Korean name where known).
+// The Map button opens a Google Maps search in the page's language for `query`, or for the branch name in
+// `mapUrl` when set (see mapQuery below).
 // To add a photo, put the file in public/images/neighborhood/ and set `photo` on that place.
 
 export type CategoryKey = "dining" | "visit" | "essentials";
@@ -23,7 +24,7 @@ export type Place = {
   query: string;
   /** Card photo in public/images/neighborhood/, e.g. "/images/neighborhood/visit-01.jpg". Leave out to show the icon tile. */
   photo?: string;
-  /** Exact Naver Map place page; when set, the Map button opens it instead of a search for `query`. */
+  /** Naver Map place page; its search term (the exact branch name) is what the Map button looks up on Google Maps. */
   mapUrl?: string;
 };
 
@@ -45,7 +46,18 @@ export type Category = {
 
 const near = (q: string) => `${q} 판교 대장동`;
 
-export const naverMap = (query: string) => `https://map.naver.com/p/search/${encodeURIComponent(query)}`;
+/** Google Maps search in the page's language (`hl`, e.g. "en" or "zh-CN"), so guests get English or Chinese
+ *  labels instead of Naver's Korean-only pages. */
+export const googleMap = (query: string, hl: string) =>
+  `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(query)}&hl=${hl}`;
+
+/** What the Map button searches for: the exact branch name from the place's Naver link when it names the area
+ *  (e.g. "파스쿠찌 판교대장점"), otherwise `query`, which already includes the area where it is needed. */
+export function mapQuery(place: Pick<Place, "query" | "mapUrl">) {
+  const match = place.mapUrl?.match(/\/p\/search\/([^/?]+)/)?.[1];
+  const branch = match && decodeURIComponent(match);
+  return branch && /판교|대장/.test(branch) ? branch : place.query;
+}
 
 export function neighborhoodContent(L: L) {
 

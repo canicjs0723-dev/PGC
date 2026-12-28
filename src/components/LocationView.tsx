@@ -16,11 +16,13 @@ function locationData(L: L) {
   const { site } = siteContent(L);
   const fullAddress = `${site.address.street} (${site.address.lot})`;
   const mapSearch = encodeURIComponent(site.mapSearchKo);
+  // Google Maps labels follow the page language (English or Simplified Chinese).
+  const mapLang = L("en", "zh-CN");
   // Each link opens that service's place search for the complex name.
   const mapLinks = [
     { label: L("Naver Map", "Naver地图"), href: `https://map.naver.com/p/search/${mapSearch}` },
     { label: L("Kakao Map", "Kakao地图"), href: `https://map.kakao.com/link/search/${mapSearch}` },
-    { label: L("Google Maps", "谷歌地图"), href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapGoogleKo)}` },
+    { label: L("Google Maps", "谷歌地图"), href: `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(site.mapGoogleKo)}&hl=${mapLang}` },
   ];
 
   // Parking route steps, in order. `route` draws the direction arrow on each photo (percent coordinates).
@@ -67,13 +69,13 @@ function locationData(L: L) {
     },
   ];
 
-  return { fullAddress, mapLinks, arrival, walking };
+  return { fullAddress, mapLang, mapLinks, arrival, walking };
 }
 
 export default function LocationView() {
   const L = useL();
   const { directions, parking, site } = siteContent(L);
-  const { fullAddress, mapLinks, arrival, walking } = locationData(L);
+  const { fullAddress, mapLang, mapLinks, arrival, walking } = locationData(L);
   return (
     <>
       <PageHero
@@ -142,7 +144,7 @@ export default function LocationView() {
                 compact "open in Maps" button only. www.google.com is the current host; maps.google.com only redirects there. */}
             <iframe
               title={L("Map of Pangyo Global Campus (TH212)", "板桥环球园区（TH212）地图")}
-              src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapGoogleKo)}&t=&z=16&ie=UTF8&iwloc=&output=embed`}
+              src={`https://www.google.com/maps?q=${encodeURIComponent(site.mapGoogleKo)}&t=&z=16&ie=UTF8&iwloc=&output=embed&hl=${mapLang}`}
               className="absolute inset-0 size-full grayscale-[35%]"
               loading="lazy"
               referrerPolicy="no-referrer-when-downgrade"

@@ -38,7 +38,7 @@ export function siteContent(L: L) {
     // Business inquiry line printed in the official brochure (not a personal number).
     inquiryPhone: "031-613-2360",
     inquiryPhoneTel: "+82316132360",
-    inquiryEmail: "evan.kim@rondakorea.com",
+    inquiryEmail: "evan.kim@rondacorp.com",
     // Contact form mailer: the Web app URL of docs/contact-form-apps-script.gs deployed from the operator's Google
     // account (https://script.google.com/macros/s/…/exec). It emails each inquiry to inquiryEmail. Empty = not set up.
     contactFormUrl: "https://script.google.com/macros/s/AKfycbxpR-3_bFYw2pt8llZ-nQEhOFh-DuUPrCDB34EwNEDxFi8Mc27U6Vvwv1Uya234rxU/exec",

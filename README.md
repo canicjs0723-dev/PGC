@@ -13,10 +13,10 @@ Open `http://localhost:3000`.
 
 ## Contact form delivery
 
-GitHub Pages cannot send email, so the contact form posts to [FormSubmit](https://formsubmit.co), which emails each inquiry to `inquiryEmail` in `src/content/site.ts` (`evan.kim@rondakorea.com`). No account, key or repository variable is needed.
+GitHub Pages cannot send email, so the contact form posts to [FormSubmit](https://formsubmit.co), which emails each inquiry to `inquiryEmail` in `src/content/site.ts` (`evan.kim@rondacorp.com`). No account, key or repository variable is needed.
 
 1. After deploying, submit one test inquiry on the live site.
-2. FormSubmit sends a one-time **Activate Form** email to `evan.kim@rondakorea.com` (check spam too). Click the button in it.
+2. FormSubmit sends a one-time **Activate Form** email to `evan.kim@rondacorp.com` (check spam too). Click the button in it.
 3. From then on every inquiry arrives in that inbox as a table, with the visitor's email as Reply-To. Submit a second test to confirm.
 
 To change the recipient, edit `inquiryEmail` in `src/content/site.ts`; the new address needs the same one-time activation. The form validates required fields and email format, requires privacy consent, and includes FormSubmit's `_honey` spam trap.

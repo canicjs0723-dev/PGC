@@ -51,6 +51,18 @@ function PlaceCard({ place, index, showMap }: { place: Place; index: number; sho
             ))}
           </dl>
         )}
+        {place.address && (
+          <p className="mt-4 flex gap-2 text-[0.8125rem] leading-snug text-charcoal/70">
+            <svg viewBox="0 0 24 24" className="mt-0.5 size-3.5 shrink-0 text-accent" fill="none" stroke="currentColor" strokeWidth="1.6" aria-hidden>
+              <path d="M12 21s-6.5-5.6-6.5-11a6.5 6.5 0 0 1 13 0c0 5.4-6.5 11-6.5 11z" />
+              <circle cx="12" cy="10" r="2.3" />
+            </svg>
+            <span>
+              <span className="sr-only">{L("Address: ", "地址：")}</span>
+              {place.address}
+            </span>
+          </p>
+        )}
         <div className="min-h-5 flex-1" />
         <a
           href={place.mapUrl ?? naverMap(place.query)}

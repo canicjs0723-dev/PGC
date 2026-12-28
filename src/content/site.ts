@@ -31,7 +31,7 @@ export function siteContent(L: L) {
     complex: L("TH212 Pangyo", "板桥TH212"),
     address: {
       rooms: L("Building 205, Units 403 & 404", "205栋 403、404室"),
-      street: L("25, Pangyodaejang-ro 2-gil, Bundang-gu, Seongnam-si", "城南市盆唐区板桥大庄路2街25"),
+      street: L("25, Pangyodaejang-ro 7-gil, Bundang-gu, Seongnam-si", "城南市盆唐区板桥大庄路7街25"),
       lot: L("Daejang-dong 596", "大庄洞596"),
       country: L("Republic of Korea", "韩国"),
     },

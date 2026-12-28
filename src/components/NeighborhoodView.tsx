@@ -7,7 +7,7 @@ import PageTabs from "@/components/PageTabs";
 import { Container, SectionLabel } from "@/components/ui";
 import { PlaceIcon } from "@/components/PlaceIcon";
 import { WalkingMap } from "@/components/WalkingMap";
-import { type Category, type CategoryKey, type Place, googleMap, mapQuery, neighborhoodContent } from "@/content/neighborhood";
+import { type Category, type CategoryKey, type Place, neighborhoodContent, naverMap } from "@/content/neighborhood";
 import { useL } from "@/i18n/client";
 
 const pad = (n: number) => String(n).padStart(2, "0");
@@ -53,7 +53,7 @@ function PlaceCard({ place, index, showMap }: { place: Place; index: number; sho
         )}
         <div className="min-h-5 flex-1" />
         <a
-          href={googleMap(mapQuery(place), L("en", "zh-CN"))}
+          href={place.mapUrl ?? naverMap(place.query)}
           target="_blank"
           rel="noopener noreferrer"
           className={`inline-flex items-center justify-center gap-2 text-[0.8125rem] uppercase tracking-[0.14em] transition-colors ${
